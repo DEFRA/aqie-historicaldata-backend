@@ -197,7 +197,11 @@ namespace AqieHistoricaldataBackend.Atomfeed.Services
                 new() { PollutantName = "Ammonium in PM2.5",                          PollutantMasterUrl = "1045" },
                 new() { PollutantName = "Nitrate in PM2.5",                          PollutantMasterUrl = "1046" },
                 new() { PollutantName = "Sulphate in PM2.5",                          PollutantMasterUrl = "1047" },
-                new() { PollutantName = "Gaseous ammonia",                          PollutantMasterUrl = "35" }
+                new() { PollutantName = "Gaseous ammonia",                          PollutantMasterUrl = "35" },
+                new() { PollutantName = "Reactive mercury",                          PollutantMasterUrl = "653" },
+                new() { PollutantName = "Elemental mercury",                          PollutantMasterUrl = "4013" },
+                new() { PollutantName = "Mercury in PM2.5",                          PollutantMasterUrl = "1013" },
+                new() { PollutantName = "Total gaseous mercury",                          PollutantMasterUrl = "4813" }
 
             };
 
