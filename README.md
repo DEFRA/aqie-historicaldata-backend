@@ -2,6 +2,8 @@
 
 Core delivery C# ASP.NET backend template.
 
+Runtime: .NET 10 (LTS). Requires the [.NET SDK 10.0](https://dotnet.microsoft.com/download/dotnet/10.0).
+
 * [Install MongoDB](#install-mongodb)
 * [Inspect MongoDB](#inspect-mongodb)
 * [Testing](#testing)
