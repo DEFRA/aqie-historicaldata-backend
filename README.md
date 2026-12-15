@@ -57,7 +57,7 @@ from Excel files in S3 at startup.
 
 ## Requirements
 
-- [.NET SDK 8.0](https://dotnet.microsoft.com/download/dotnet/8.0)
+- [.NET SDK 10.0](https://dotnet.microsoft.com/download/dotnet/10.0)
 - [Docker Desktop](https://www.docker.com/products/docker-desktop/) — recommended, as Compose
   starts MongoDB and LocalStack alongside the app
 
