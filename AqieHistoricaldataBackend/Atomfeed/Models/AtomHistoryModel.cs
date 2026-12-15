@@ -43,6 +43,8 @@ namespace AqieHistoricaldataBackend.Atomfeed.Models
         public class QueryStringData
         {
             public string? StationReadDate { get; set; }
+            public string? RegionId { get; set; }
+            public string? AgglomerationID { get; set; }
             public string? Region { get; set; }
             public string? regiontype { get; set; }
             public string? SiteType { get; set; }
@@ -107,7 +109,9 @@ namespace AqieHistoricaldataBackend.Atomfeed.Models
             public string? LocalSiteId { get; init; }
             public string? AreaType { get; init; }
             public string? SiteType { get; init; }
+            public string? AgglomerationID { get; init; }
             public string? ZoneRegion { get; init; }
+            public string? RegionId { get; init; }
             public string? Latitude { get; init; }
             public string? Longitude { get; init; }
             public string? NetworkType { get; set; }
@@ -196,6 +200,10 @@ namespace AqieHistoricaldataBackend.Atomfeed.Models
             public string DataSource { get; set; } = string.Empty;
             [BsonElement("year")]
             public string Year { get; set; } = string.Empty;
+            [BsonElement("regionId")]
+            public string RegionId { get; set; } = string.Empty;
+            [BsonElement("agglomerationID")]
+            public string AgglomerationID { get; set; } = string.Empty;
             [BsonElement("region")]
             public string Region { get; set; } = string.Empty;
             [BsonElement("regiontype")]
@@ -378,6 +386,18 @@ namespace AqieHistoricaldataBackend.Atomfeed.Models
             public string? pollutantName { get; set; }
             public string? pollutant_Abbreviation { get; set; }
             public string? pollutant_value { get; set; }           
+        }
+
+        public class RegionInfo
+        {
+            public string? RegionId { get; set; }
+            public string? RegionName { get; set; }
+        }
+
+        public class AgglomerationInfo
+        {
+            public string? AgglomerationId { get; set; }
+            public string? AgglomerationRegion { get; set; }
         }
     }
 }
